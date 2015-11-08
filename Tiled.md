@@ -11,5 +11,11 @@ The <map> element is the root element.  The following are attributes of the map 
 
 The <tileset> element is a child of the map element.  It has the following attributes.
 
-* firstgid - the global id of the first tile in the tileset.  Layers will refer to tiles in the tileset through a global id.  The global id of the nth tile in a tileset is firstgid + n - 1.
+* firstgid - the global id of the first tile in the tileset.  Layers will refer to tiles in the tileset through a global id.  The global id of the nth tile in a tileset is _firstgid + n - 1_.
+* name - name of the tileset
+* tilewidth - maximum width of tiles in the tileset
+* tileheight - maximum height of tiles in the tileset
+* spacing - the space in pixels between the tiles in the tileset image
+* tilecount - the number of tiles in the tileset
+
 
