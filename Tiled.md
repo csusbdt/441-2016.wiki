@@ -18,10 +18,10 @@ The <tileset> element has the following attributes.
 * tilewidth - maximum width of tiles in the tileset
 * tileheight - maximum height of tiles in the tileset
 * spacing - the space in pixels between the tiles in the tileset image
-* tilecount - the number of tiles in the tileset
+* __tilecount__ the number of tiles in the tileset
 
 The tileset element contains image and tile elements.
 
 The <image> element has the following attributes.
 
-
+* __source__ the tileset image file.
